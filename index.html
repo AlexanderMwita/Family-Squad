@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Family Squad - Nyumbani</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>One Family Squad</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Fedha</a></li>
+                <li><a href="#">Kalenda</a></li>
+                <li><a href="#">Mawasiliano</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="fedha">
+            <h2>Hali ya Fedha ya Familia</h2>
+            <div class="card">
+                <p>Salio la Akiba: <strong id="salio-namba">500000</strong></p>
+                <div class="input-group" style="margin-top: 15px;">
+    <input type="text" id="maelezo" placeholder="Maelezo (mf: Chakula)">
+    <input type="number" id="kiasi" placeholder="Kiasi (Tsh)">
+    <button onclick="hifadhiTaarifa()">Hifadhi</button>
+</div>
+<p id="ujumbe" style="color: blue; margin-top: 10px;"></p>
+                <button>Ongeza Mapato/Matumizi</button>
+            </div>
+        </section>
+
+        <section id="kalenda">
+            <h2>Matukio ya Karibu</h2>
+            <div class="card">
+                <ul>
+                    <li>📅 <strong>25 Jan:</strong> Kikao cha Bajeti</li>
+                    <li>🎂 <strong>02 Feb:</strong> Birthday ya Mdogo</li>
+                </ul>
+            </div>
+        </section>
+        <section id="mawasiliano">
+    <h2>Chat ya Familia</h2>
+    <div id="chat-box" style="height: 200px; border: 1px solid #ddd; padding: 10px; overflow-y: scroll; background: #f9f9f9; margin-bottom: 10px;">
+        <p><strong>Mama:</strong> Habari za mchana?</p>
+        <p><strong>Baba:</strong> Salama, vipi maendeleo ya website?</p>
+    </div>
+    
+    <div class="input-group">
+        <input type="text" id="chat-input" placeholder="Andika ujumbe hapa...">
+        <button onclick="tumaUjumbe()">Tuma</button>
+    </div>
+</section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 One Family Squad</p>
+    </footer>
+<script src="script.js"></script>
+<script type="module" src="script.js"></script>
+</body>
+</html>
